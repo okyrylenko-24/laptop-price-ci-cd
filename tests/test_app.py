@@ -38,3 +38,16 @@ def test_invalid_input():
     })
 
     assert response.status_code == 400
+
+
+def test_invalid_json():
+    client = app.test_client()
+
+    response = client.post(
+        "/predict",
+        data="invalid json",
+        content_type="application/json"
+    )
+
+    assert response.status_code == 400
+    assert response.get_json()["error"] == "Invalid JSON"
