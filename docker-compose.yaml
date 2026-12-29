@@ -2,7 +2,7 @@ services:
   gitea:
     image: gitea/gitea:latest
     environment:
-      GITEA__webhook__ALLOWED_HOST_LIST: "jenkins"
+      GITEA__webhook__ALLOWED_HOST_LIST: "private:8080"
     ports:
       - "127.0.0.1:3000:3000"
     volumes:
