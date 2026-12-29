@@ -1,0 +1,14 @@
+.git/
+.github/
+.idea/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.joblib
+.env
+.env.*
+jenkins/
+Jenkinsfile
+docker-compose.yaml
+README.md
